@@ -27,3 +27,4 @@ A princípio, o cliente pode usar o aplicativo sem um login ativo, porém com as
 
 Total: 18 casos de uso.
 
+[Imagens do App](https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-9/tree/main/prints)
