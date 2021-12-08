@@ -34,26 +34,3 @@
 |  Ver Historico de Compra |   |  x |
 | Ver Carrinho  |   |  x |
 
-
-
-
-
-
-# Matriz Perfil X Funcionalidades 
-
-
-|  Funcionalidades/Perfil |  Administrador | Cliente  |
-| ------------ | ------------ | ------------ |
-| Criar Cadastro  | x | x  |
-|  Assinar Plano |   | x  |
-| Atualizar Plano | x |   |
-| Compra Livro  |   |  x |
-|  Pegar Emprestivo Livro |   |  x |
-| Cancelar Plano  | x  |  x |
-|  Consultar Livros Disponiveis | x  | x  |
-| Manter Catálogo  | x  |   |
-| Cancelar Emprestimo Livro | x  | x  |
-|  Ver Relatórios De Vendas | x  |   |
-|  Ver Historico de Compra |   |  x |
-| Ver Carrinho  |   |  x |
-
