@@ -40,11 +40,16 @@
 3. Assinar Plano
 4. Cancelar Plano
 5. Atualizar Plano
-6. Manter Catálogo
-7. Comprar Livro
-8. Ver Carrinho
-9. Ver Histórico de Compra
-10. Ver Relatório de Venda
-11. Consultar Livros Disponíveis
-12. Pegar Emprestimo Livro
-13. Cancelar Emprestimo de Livro
+6. Manter Plano
+7. Manter Catálogo
+8. Atualizar Catálogo
+9. Comprar Livro
+10. Ver Carrinho
+11. Ver Histórico de Compra
+12. Ver Relatório de Venda
+13. Consultar Livros Disponíveis
+14. Pegar Emprestimo Livro
+15. Manter Emprestimo
+16. Cancelar Emprestimo de Livro
+17. Relatorio de Vendas
+18. Relatório de Emprestimos
