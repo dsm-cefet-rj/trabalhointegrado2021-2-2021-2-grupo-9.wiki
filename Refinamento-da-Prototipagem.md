@@ -34,3 +34,17 @@
 |  Ver Historico de Compra |   |  x |
 | Ver Carrinho  |   |  x |
 
+# Prioridade de Requisitos
+1. Criar Cadastro
+2. Login
+3. Assinar Plano
+4. Cancelar Plano
+5. Atualizar Plano
+6. Manter Catálogo
+7. Comprar Livro
+8. Ver Carrinho
+9. Ver Histórico de Compra
+10. Ver Relatório de Venda
+11. Consultar Livros Disponíveis
+12. Pegar Emprestimo Livro
+13. Cancelar Emprestimo de Livro
