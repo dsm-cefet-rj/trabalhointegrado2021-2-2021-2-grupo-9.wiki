@@ -19,20 +19,20 @@
 # Matriz Perfil X Funcionalidades 
 
 
-|  Funcionalidades/Perfil |  Administrador | Cliente  |
-| ------------ | ------------ | ------------ |
-| Criar Cadastro  | x | x  |
-|  Assinar Plano |   | x  |
-| Atualizar Plano | x |   |
-| Compra Livro  |   |  x |
-|  Pegar Emprestivo Livro |   |  x |
-| Cancelar Plano  | x  |  x |
-|  Consultar Livros Disponiveis | x  | x  |
-| Manter Catálogo  | x  |   |
-| Cancelar Emprestimo Livro | x  | x  |
-|  Ver Relatórios De Vendas | x  |   |
-|  Ver Historico de Compra |   |  x |
-| Ver Carrinho  |   |  x |
+|  Funcionalidades/Perfil | Administrador | Gerente | Cliente  |
+| ------------ | ------------ | ------------ | ------------ |
+| Criar Cadastro  | x | x | x  |
+|  Assinar Plano | x |   | x  |
+| Atualizar Plano | x | x |   |
+| Compra Livro  | x |   |  x |
+|  Pegar Emprestivo Livro | x  |   |  x |
+| Cancelar Plano | x  | x  |  x |
+|  Consultar Livros Disponiveis | x  | x  | x  |
+| Manter Catálogo  | x | x  |   |
+| Cancelar Emprestimo Livro | x | x  | x  |
+|  Ver Relatórios De Vendas | x | x  |   |
+|  Ver Historico de Compra | x |   |  x |
+| Ver Carrinho  | x |   |  x |
 
 # Prioridade de Requisitos
 1. Assinar Plano
