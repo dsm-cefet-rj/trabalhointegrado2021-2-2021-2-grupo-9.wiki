@@ -51,3 +51,9 @@
 14. Cancelar Emprestimo de Livro
 15. Relatorio de Vendas
 16. Relatório de Emprestimos
+
+# Divisão das responsabilidades
+  * Assinatura: Iran
+  * Categoria: Flávio
+  * Livro: Julie
+  * Plano: Rubens
